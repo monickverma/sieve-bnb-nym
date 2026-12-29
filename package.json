@@ -1,0 +1,35 @@
+{
+  "name": "sieve-bnb-nym",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fail-closed Nym Mixnet RPC Shield, EIP-1193/ethers v6 transport, and Onchain Agent Workbench for BNB Chain",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "cli:socks5": "node cli/socks5-verify.mjs"
+  },
+  "dependencies": {
+    "@nymproject/mix-fetch": "3.1.2",
+    "ethers": "^6.16.0",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.4",
+    "jsdom": "^28.1.0",
+    "tailwindcss": "^4.2.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-top-level-await": "^1.6.0",
+    "vite-plugin-wasm": "^3.5.0",
+    "vitest": "^4.0.18"
+  }
+}
