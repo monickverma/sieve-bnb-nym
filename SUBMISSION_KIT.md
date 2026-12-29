@@ -6,26 +6,14 @@
 
 ---
 
-## 1. Your 4 Human-Only Steps (10–15 Minutes Total)
+## 1. Your 2 Remaining Human-Only Steps (~5 Minutes Total)
 
-1. **Push this folder to a public GitHub repo** (e.g., `sieve-bnb-nym`):
-   ```powershell
-   cd C:\Users\KIIT\.gemini\antigravity\scratch\sieve-bnb-nym
-   git init
-   git add .
-   git commit -m "feat: Sieve fail-closed Nym mixnet RPC & agent shield for BNB Chain"
-   # Create a public repo on github.com and push:
-   git branch -M main
-   git remote add origin https://github.com/<YOUR_USERNAME>/sieve-bnb-nym.git
-   git push -u origin main
-   ```
-2. **Deploy the live App Website (free, ~60 seconds):**
-   - Option A (Vercel CLI): `npx vercel --prod` inside `sieve-bnb-nym`
-   - Option B (Cloudflare Pages / Vercel Dashboard): Import your `sieve-bnb-nym` GitHub repo (Build command: `npm run build`, Output directory: `dist`).
-3. **Record a 90-second Demo Video & Post the X Intro** (copy-paste scripts below).
-4. **Submit on HackQuest** before **Jan 15, 2027 (23:59 UTC)** with all 4 mandatory links:
-   - Public GitHub repo URL
-   - Live deployed App URL
+*(Already completed: public GitHub repo `https://github.com/monickverma/sieve-bnb-nym` pushed & live production app deployed at `https://sieve-bnb-nym.vercel.app`!)*
+
+1. **Record a 90-second Demo Video & Post the X Intro** (copy-paste scripts below).
+2. **Submit on HackQuest** before **Jan 15, 2027 (23:59 UTC)** with all 4 mandatory links:
+   - Public GitHub repo URL: `https://github.com/monickverma/sieve-bnb-nym`
+   - Live deployed App URL: `https://sieve-bnb-nym.vercel.app`
    - X (Twitter) launch post URL
    - Demo video link (YouTube unlisted/public or Loom)
 
@@ -70,8 +58,8 @@ Sieve combines two real Nym transports with hard fail-closed enforcement:
 > - RFC 1928 SOCKS5h headless agent CLI (zero local DNS leaks)
 > - SHA-256 verifiable routing proof receipts
 >
-> Live app: <YOUR_LIVE_URL>  
-> Code: <YOUR_GITHUB_URL>
+> Live app: https://sieve-bnb-nym.vercel.app  
+> Code: https://github.com/monickverma/sieve-bnb-nym
 
 ---
 

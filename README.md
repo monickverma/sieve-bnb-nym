@@ -1,6 +1,7 @@
 # Sieve — Fail-Closed Nym Mixnet RPC & Agent Shield for BNB Chain
 
-**BNB Chain Privacy Hackathon (Nym Track: Network Privacy for Wallets, Apps and Agents)**
+**BNB Chain Privacy Hackathon (Nym Track: Network Privacy for Wallets, Apps and Agents)**  
+**Live App:** https://sieve-bnb-nym.vercel.app · **Repo:** https://github.com/monickverma/sieve-bnb-nym
 
 Sieve routes BNB Smart Chain (`56`), BSC Testnet (`97`), and opBNB (`204`) JSON-RPC calls, DeFi contract reads, off-chain price oracles, and autonomous agent workflows strictly through the **Nym 3-hop Sphinx mixnet** (`@nymproject/mix-fetch@3.1.2` in the browser and RFC 1928 `SOCKS5h` in Node.js CLI) — with **hard fail-closed enforcement** so zero bytes ever leak over clearnet if the mixnet is unavailable.
 
